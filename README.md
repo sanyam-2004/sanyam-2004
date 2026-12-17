@@ -1,8 +1,8 @@
 ## Hi, I'm Sanyam 👋
 
-FPGA engineer working on RTL design, timing closure and verification on AMD Versal, Alveo and Zynq.
+FPGA engineer working on RTL design, timing closure and verification.
 
-- 🔧 **Work:** RTL design, AXI / AXI-Stream datapaths, Ethernet and PCIe integration, partial reconfiguration (DFX), embedded Linux (PetaLinux)
+- 🔧 **Work:** RTL design, AXI / AXI-Stream datapaths, Ethernet and PCIe integration, partial reconfiguration, embedded Linux, on AMD/Xilinx FPGAs and SoCs
 - 🧪 **Verification:** self-checking testbenches, cocotb, formal (SymbiYosys), mutation testing, Verilator lint
 - 🎓 B.E. Electronics & Communication, Thapar Institute of Engineering & Technology (2026)
 - 📫 [LinkedIn](https://www.linkedin.com/in/sanyam-aggarwal-sa1309) · [ORCID](https://orcid.org/0009-0005-9419-4225)
