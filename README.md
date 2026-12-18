@@ -7,7 +7,7 @@ FPGA engineer working on RTL design, timing closure and verification.
 - 🎓 B.E. Electronics & Communication, Thapar Institute of Engineering & Technology (2026)
 - 📫 [LinkedIn](https://www.linkedin.com/in/sanyam-aggarwal-sa1309) · [ORCID](https://orcid.org/0009-0005-9419-4225)
 
-### Featured project
+### Featured projects
 
 **[FPGA Feed Handler for NASDAQ ITCH 5.0](https://github.com/openfpga-labs/fpga-itch-feed-public)** · SystemVerilog, cocotb, Python, Vivado · Apache-2.0, co-authored with Sambhav Mehta and Manan Garg
 
@@ -20,10 +20,20 @@ A low-latency market-data pipeline from Ethernet to best-bid/offer output: UDP/I
 
 Simulation and Vivado implementation only; not yet run on hardware.
 
+**[Streaming FIR Filter on Intel Cyclone V](https://github.com/openfpga-labs/fpga-fir-avalon)** · SystemVerilog, Quartus Prime, Questa, Avalon-ST/MM · Apache-2.0
+
+A 32-tap pipelined FIR filter with Avalon-ST data and Avalon-MM control interfaces, packaged as a Platform Designer component.
+
+- Bit-exact against a Python golden model with cocotb on Questa; one sample per clock, 9-cycle latency
+- Timing closed at 200 MHz on Cyclone V in Quartus Prime (Fmax 231.75 MHz, slow 85 °C corner); 16 DSP blocks, 850 ALMs
+- Atomic coefficient swap while streaming
+
+Simulation and Quartus implementation only; not run on hardware.
+
 ### Publication
 
 [Low-Latency Stereo Vision Capture using Synchronized Dual USB Cameras on Resource-Constrained Hardware](https://link.springer.com/chapter/10.1007/978-3-032-26298-1_35), VDAT 2025 (Springer)
 
 ### Tools
 
-Verilog · SystemVerilog · Python · C/C++ · Tcl · Vivado · Vitis · PetaLinux · Git
+Verilog · SystemVerilog · Python · C/C++ · Tcl · Vivado · Quartus Prime · Questa · cocotb · Vitis · PetaLinux · Git
